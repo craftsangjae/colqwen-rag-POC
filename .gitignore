@@ -1,0 +1,15 @@
+# Data files (too large for GitHub)
+data/images/
+data/index/
+data/pdfs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
